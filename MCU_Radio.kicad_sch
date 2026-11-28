@@ -4550,7 +4550,7 @@
 		)
 		(uuid "4bed37c3-86e3-59dc-b80c-a5c74a1ae1ba")
 	)
-	(text "RF switch: DIO2 is high during TX; CTRL high selects RF1 (TX) as in the Semtech reference design. RF_LORA goes to J7 (U.FL). Antenna matching not included."
+	(text "RF switch: DIO2 is high during TX; CTRL high selects RF1 (TX) as in the Semtech reference design. The antenna path ends at J7 (U.FL) on this sheet. Antenna matching not included."
 		(exclude_from_sim no)
 		(at 15.24 236.474 0)
 		(effects
@@ -14589,6 +14589,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 184.15 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C85823"
 			(at 184.15 137.16 0)
 			(hide yes)
 			(show_name no)

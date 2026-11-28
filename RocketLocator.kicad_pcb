@@ -22230,6 +22230,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C85823"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "520801e0-4d16-4ca3-a087-67d9e81c8111")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/fc5f6062-7bdf-54e7-8e59-2a92d20131cc/bd392a65-7554-5f85-8b2c-ae2765f4aea5")
 		(sheetname "/MCU_Radio/")
 		(sheetfile "MCU_Radio.kicad_sch")
