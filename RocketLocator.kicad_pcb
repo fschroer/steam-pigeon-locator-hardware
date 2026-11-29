@@ -6649,7 +6649,7 @@
 	(footprint "Capacitor_SMD:C_0201_0603Metric"
 		(layer "F.Cu")
 		(uuid "3d34bb0d-192d-455b-96d6-22e9b7e5ac91")
-		(at 26.465 62.595)
+		(at 33.375 44.335 180)
 		(descr "Capacitor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C73"
@@ -6772,21 +6772,21 @@
 			)
 		)
 		(pad "" smd roundrect
-			(at -0.345 0)
+			(at -0.345 0 180)
 			(size 0.318 0.36)
 			(layers "F.Paste")
 			(roundrect_rratio 0.25)
 			(uuid "59911bac-91fe-41a2-9146-76c7e58e73d0")
 		)
 		(pad "" smd roundrect
-			(at 0.345 0)
+			(at 0.345 0 180)
 			(size 0.318 0.36)
 			(layers "F.Paste")
 			(roundrect_rratio 0.25)
 			(uuid "8cb31970-be82-4511-a13c-2386cb049fe1")
 		)
 		(pad "1" smd roundrect
-			(at -0.32 0)
+			(at -0.32 0 180)
 			(size 0.46 0.4)
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.25)
@@ -6794,7 +6794,7 @@
 			(uuid "1a2d4c08-218b-401d-bb1a-d072b8dd42f8")
 		)
 		(pad "2" smd roundrect
-			(at 0.32 0)
+			(at 0.32 0 180)
 			(size 0.46 0.4)
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.25)
@@ -20831,7 +20831,8 @@
 		(property "Reference" "R60"
 			(at 0 1.17 0)
 			(layer "B.SilkS")
-			(uuid "cabbbb2f-ab11-41ec-a6c9-a43342d8e5dc")
+			(hide yes)
+			(uuid "1dc357aa-99cd-4869-8452-be005d71702c")
 			(effects
 				(font
 					(size 1 1)
@@ -20843,7 +20844,7 @@
 		(property "Value" "220"
 			(at 0 -1.17 0)
 			(layer "B.Fab")
-			(uuid "d8f39cae-b3b3-4bcf-9025-3b655c5a446e")
+			(uuid "17a083d3-07d7-4727-85c7-2780cb6e49aa")
 			(effects
 				(font
 					(size 1 1)
@@ -20856,7 +20857,7 @@
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "dc0364a9-6baa-404f-8571-31586165b744")
+			(uuid "0c2feb77-8996-4014-ba2d-db4652e54eaa")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20868,7 +20869,7 @@
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "6dafb2b7-53c2-4ccd-afdd-c91498394d0b")
+			(uuid "5146f375-370f-487c-9e78-f1043ff8ea06")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -32728,6 +32729,7 @@
 		(property "Reference" "C74"
 			(at 0 1.16 180)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "91bdd406-7fa5-4241-9eaa-bc6dd6d0909c")
 			(effects
 				(font
@@ -37896,7 +37898,8 @@
 		(property "Reference" "FB2"
 			(at 0 1.17 180)
 			(layer "B.SilkS")
-			(uuid "600dfe24-b930-48fe-9cfb-25656679f47b")
+			(hide yes)
+			(uuid "6c7cbbc1-25da-4a7c-b12f-16f3d6aadbe3")
 			(effects
 				(font
 					(size 1 1)
@@ -37908,7 +37911,7 @@
 		(property "Value" "10R@100MHz"
 			(at 0 -1.17 180)
 			(layer "B.Fab")
-			(uuid "74509c5b-e9a6-4456-9774-812039d8e43b")
+			(uuid "f680ac8c-552e-4065-8a35-459ceb20e8a2")
 			(effects
 				(font
 					(size 1 1)
@@ -37921,7 +37924,7 @@
 			(at 0 0 180)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "c5f92edf-0931-4fdc-899e-a0e75353b39d")
+			(uuid "ed3e8581-b612-49d4-9359-9c05f8433aa2")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -37933,7 +37936,7 @@
 			(at 0 0 180)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "0df7015e-3871-4770-b80f-6ccfb2fa4f48")
+			(uuid "2354aa6d-5766-40b7-be94-8a113fc031e8")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -39968,7 +39971,7 @@
 		(layer "Edge.Cuts")
 		(uuid "f7a1fdec-3373-4f2c-9bd7-3412559ac482")
 	)
-	(gr_text "SPL915STM B02"
+	(gr_text "SPL915STM B03"
 		(at 34.2 44.27 0)
 		(layer "F.SilkS")
 		(uuid "3def0672-3d83-48f7-bcb3-c4be8da902d5")
