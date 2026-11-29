@@ -28627,6 +28627,184 @@
 			)
 		)
 	)
+	(footprint "Custom:SWD_Pads_1x05_P2.54mm"
+		(layer "B.Cu")
+		(uuid "70a83820-5bf1-4d6b-8fa2-d88242abf91a")
+		(at 52.46 43.1 180)
+		(descr "SWD programming pads, 1x5, 2.54 mm pitch, 1.2 mm round, for a pogo-pin clip. Pins: 1 3V3, 2 SWDIO, 3 SWCLK, 4 nRESET, 5 GND")
+		(tags "SWD test pads pogo")
+		(property "Reference" "J13"
+			(at 5.08 -1.6 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "8e0d19e0-77a0-4c13-b7dc-dac4b52aefe3")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Value" "SWD pads"
+			(at 5.08 -2.6 0)
+			(layer "B.Fab")
+			(uuid "ed335ead-6973-43af-a75f-6f25eb2911e1")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "c854b970-d962-4a79-8cd5-505a2b422238")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Description" "SWD programming pads on the bottom edge for a 1x5 2.54 mm pogo-pin clip. 1 3V3, 2 SWDIO, 3 SWCLK, 4 nRESET, 5 GND."
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "3bdc1944-c68c-45f8-b104-2d9d47023fee")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(path "/58e6ff64-b770-4673-bf8c-e3ce303e9e4f")
+		(attr smd exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_rect
+			(start -0.95 0.95)
+			(end 11.11 -0.95)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "B.CrtYd")
+			(uuid "66b05c33-50be-44d2-8852-bf14059f2a75")
+		)
+		(fp_rect
+			(start -0.7 0.7)
+			(end 10.86 -0.7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "B.Fab")
+			(uuid "0023cf17-7da1-4505-9c0d-49e725535ae9")
+		)
+		(fp_text user "GND"
+			(at 10.16 1.6 0)
+			(layer "B.SilkS")
+			(uuid "b7e676ca-ee27-4ff8-ae3d-664c332ecaeb")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+				(justify mirror)
+			)
+		)
+		(fp_text user "RST"
+			(at 7.62 1.6 0)
+			(layer "B.SilkS")
+			(uuid "f67c78a6-9552-4c28-abd1-3d2f175d945b")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+				(justify mirror)
+			)
+		)
+		(fp_text user "CLK"
+			(at 5.08 1.6 0)
+			(layer "B.SilkS")
+			(uuid "845e7a99-0b7b-46c8-a640-e6b148f67687")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+				(justify mirror)
+			)
+		)
+		(fp_text user "DIO"
+			(at 2.54 1.6 0)
+			(layer "B.SilkS")
+			(uuid "7c5f4ca8-7492-4f73-b583-6af1b061eb75")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+				(justify mirror)
+			)
+		)
+		(fp_text user "3V3"
+			(at 0 1.6 0)
+			(layer "B.SilkS")
+			(uuid "d69e77a1-623d-4b38-912f-d9cff4c13f0c")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+				(justify mirror)
+			)
+		)
+		(pad "1" smd roundrect
+			(at 0 0 180)
+			(size 1.2 1.2)
+			(layers "B.Cu" "B.Mask")
+			(roundrect_rratio 0.15)
+			(net "+3V3")
+			(uuid "67584663-1309-4577-8af0-eed835d810ab")
+		)
+		(pad "2" smd circle
+			(at 2.54 0 180)
+			(size 1.2 1.2)
+			(layers "B.Cu" "B.Mask")
+			(net "$SWDIO")
+			(uuid "1764b24a-5122-49e8-b53c-123fa7f828ca")
+		)
+		(pad "3" smd circle
+			(at 5.08 0 180)
+			(size 1.2 1.2)
+			(layers "B.Cu" "B.Mask")
+			(net "$SWCLK")
+			(uuid "d746563a-8ef7-43f7-a067-a3f9a73bfbc7")
+		)
+		(pad "4" smd circle
+			(at 7.62 0 180)
+			(size 1.2 1.2)
+			(layers "B.Cu" "B.Mask")
+			(net "$NRST")
+			(uuid "fa3954d1-92bb-40e9-88b3-68d9016f0ef4")
+		)
+		(pad "5" smd circle
+			(at 10.16 0 180)
+			(size 1.2 1.2)
+			(layers "B.Cu" "B.Mask")
+			(net "GND")
+			(uuid "332db01f-c3fa-4767-82e5-3442f8e5c071")
+		)
+		(embedded_fonts no)
+	)
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "B.Cu")
 		(uuid "715151ea-de30-431d-955d-22aa0d79ddbf")
