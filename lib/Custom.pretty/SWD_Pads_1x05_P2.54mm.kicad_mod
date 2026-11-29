@@ -1,0 +1,140 @@
+(footprint "SWD_Pads_1x05_P2.54mm"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "SWD programming pads, 1x5, 2.54 mm pitch, 1.2 mm round, for a pogo-pin clip. Pins: 1 3V3, 2 SWDIO, 3 SWCLK, 4 nRESET, 5 GND")
+	(tags "SWD test pads pogo")
+	(property "Reference" "REF**"
+		(at 5.08 1.6 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "78da6120-ae9d-4812-a112-b612b39e2c65")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Value" "SWD_Pads_1x05_P2.54mm"
+		(at 5.08 2.6 0)
+		(layer "F.Fab")
+		(uuid "4796d437-3d96-4c8d-900c-e40f92b004f1")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(attr smd exclude_from_pos_files exclude_from_bom)
+	(fp_text user "3V3"
+		(at 0.00 -1.6 0)
+		(layer "F.SilkS")
+		(uuid "0921bf1e-af4f-4e5d-9dd4-b9c4f6a2c1b5")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "DIO"
+		(at 2.54 -1.6 0)
+		(layer "F.SilkS")
+		(uuid "b3b2bf1d-af7c-46b9-bf25-ee2f17d262a1")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "CLK"
+		(at 5.08 -1.6 0)
+		(layer "F.SilkS")
+		(uuid "5baaac65-ac69-4adf-90e8-32c9e599e0a7")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "RST"
+		(at 7.62 -1.6 0)
+		(layer "F.SilkS")
+		(uuid "87142e8c-7006-46df-80a8-b6669bf6f2c3")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "GND"
+		(at 10.16 -1.6 0)
+		(layer "F.SilkS")
+		(uuid "4dc18821-aad9-4759-9cf9-674612c0c4c9")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_rect
+		(start -0.95 -0.95)
+		(end 11.11 0.95)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "0d2777f5-cabc-47dd-8ece-b26f7cf292a9")
+	)
+	(fp_rect
+		(start -0.7 -0.7)
+		(end 10.86 0.7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "8e4e8127-7900-4e48-83ab-62bd0e6819ed")
+	)
+	(pad "1" smd roundrect
+		(at 0.00 0)
+		(size 1.2 1.2)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.15)
+		(uuid "5e496466-48df-4221-8565-f8b8cdc675cd")
+	)
+	(pad "2" smd circle
+		(at 2.54 0)
+		(size 1.2 1.2)
+		(layers "F.Cu" "F.Mask")
+		(uuid "aea2c546-e816-43ef-825f-1c71aedc0c67")
+	)
+	(pad "3" smd circle
+		(at 5.08 0)
+		(size 1.2 1.2)
+		(layers "F.Cu" "F.Mask")
+		(uuid "c6ffe042-42f9-4d31-bd36-216f6591967a")
+	)
+	(pad "4" smd circle
+		(at 7.62 0)
+		(size 1.2 1.2)
+		(layers "F.Cu" "F.Mask")
+		(uuid "301495aa-6082-42ec-9f75-da28ddf319cc")
+	)
+	(pad "5" smd circle
+		(at 10.16 0)
+		(size 1.2 1.2)
+		(layers "F.Cu" "F.Mask")
+		(uuid "6e8e75b6-aba4-4410-82c8-468d185536ec")
+	)
+)
