@@ -557,6 +557,44 @@
         "via_diameter": 0.8,
         "via_drill": 0.4,
         "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.1,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "MCU_Fine",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.15,
+        "tuning_profile": "",
+        "via_diameter": 0.4,
+        "via_drill": 0.2,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.127,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "PWR_3V3",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.3,
+        "tuning_profile": "",
+        "via_diameter": 0.45,
+        "via_drill": 0.3,
+        "wire_width": 6
       }
     ],
     "meta": {
@@ -564,7 +602,140 @@
     },
     "net_colors": null,
     "netclass_assignments": null,
-    "netclass_patterns": []
+    "netclass_patterns": [
+      {
+        "netclass": "MCU_Fine",
+        "pattern": "$SCL"
+      },
+      {
+        "netclass": "MCU_Fine",
+        "pattern": "$SDA"
+      },
+      {
+        "netclass": "MCU_Fine",
+        "pattern": "BATTLVL"
+      },
+      {
+        "netclass": "MCU_Fine",
+        "pattern": "DS1"
+      },
+      {
+        "netclass": "MCU_Fine",
+        "pattern": "DS2"
+      },
+      {
+        "netclass": "MCU_Fine",
+        "pattern": "DS3"
+      },
+      {
+        "netclass": "MCU_Fine",
+        "pattern": "DS4"
+      },
+      {
+        "netclass": "MCU_Fine",
+        "pattern": "TIMEPULSE"
+      },
+      {
+        "netclass": "MCU_Fine",
+        "pattern": "CS_IMU"
+      },
+      {
+        "netclass": "MCU_Fine",
+        "pattern": "SCLK"
+      },
+      {
+        "netclass": "MCU_Fine",
+        "pattern": "SDI"
+      },
+      {
+        "netclass": "MCU_Fine",
+        "pattern": "SDO"
+      },
+      {
+        "netclass": "MCU_Fine",
+        "pattern": "CSB_ALT"
+      },
+      {
+        "netclass": "MCU_Fine",
+        "pattern": "CSB_MEM"
+      },
+      {
+        "netclass": "MCU_Fine",
+        "pattern": "Net-(U20-P2.06)"
+      },
+      {
+        "netclass": "MCU_Fine",
+        "pattern": "Net-(U20-P2.07)"
+      },
+      {
+        "netclass": "MCU_Fine",
+        "pattern": "Net-(U20-P2.08)"
+      },
+      {
+        "netclass": "MCU_Fine",
+        "pattern": "DARM"
+      },
+      {
+        "netclass": "MCU_Fine",
+        "pattern": "EN1"
+      },
+      {
+        "netclass": "MCU_Fine",
+        "pattern": "EN2"
+      },
+      {
+        "netclass": "MCU_Fine",
+        "pattern": "$VCP_TX"
+      },
+      {
+        "netclass": "MCU_Fine",
+        "pattern": "$VCP_RX"
+      },
+      {
+        "netclass": "MCU_Fine",
+        "pattern": "$SWDIO"
+      },
+      {
+        "netclass": "MCU_Fine",
+        "pattern": "$SWCLK"
+      },
+      {
+        "netclass": "MCU_Fine",
+        "pattern": "$NRST"
+      },
+      {
+        "netclass": "MCU_Fine",
+        "pattern": "D1"
+      },
+      {
+        "netclass": "MCU_Fine",
+        "pattern": "D2"
+      },
+      {
+        "netclass": "MCU_Fine",
+        "pattern": "D3"
+      },
+      {
+        "netclass": "MCU_Fine",
+        "pattern": "D4"
+      },
+      {
+        "netclass": "MCU_Fine",
+        "pattern": "SPKR"
+      },
+      {
+        "netclass": "MCU_Fine",
+        "pattern": "/MCU_Radio/LORA_DIO1"
+      },
+      {
+        "netclass": "PWR_3V3",
+        "pattern": "+3V3"
+      },
+      {
+        "netclass": "PWR_3V3",
+        "pattern": "3V3SW"
+      }
+    ]
   },
   "pcbnew": {
     "last_paths": {

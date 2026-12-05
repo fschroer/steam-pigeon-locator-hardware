@@ -4583,7 +4583,7 @@
 		)
 		(uuid "6799bf48-9ec5-545f-9d3b-4ae51b32b38e")
 	)
-	(text "nRF54L15 crystals use the internal load capacitors (XOSC32M/XOSC32KI INTCAP, set in firmware), as in Nordic config 1.\nPins checked against nRF54L15 PS v1.0 Table 79: SPIM00 uses its dedicated P2 pins (SCK P2.01, SDO P2.02, SDI P2.04; set E0E1 drive for 32 MHz),\nTWIM2x SCL on clock pin P1.03, SDA on P1.05, BATTLVL on AIN0 (P1.04), UARTE30 on P0. Pins arranged by side to cut crossovers (2026-11-29).\nP2 has no GPIOTE/SENSE, so every interrupt or wake input (LORA_DIO1, TIMEPULSE, DS1-4) is on P1.\nP1.02/P1.03 are NFC pins: disable NFC in NFCT PADCONFIG; P1.02 is spare, drive it high or match SCL to avoid NFC pad leakage.\nP2.10 = EN1 (output). P1.12 = EN2. P2 has no interrupts: outputs or polled inputs only. SWD on dedicated pins; no SWO/JTDI."
+	(text "nRF54L15 crystals use the internal load capacitors (XOSC32M/XOSC32KI INTCAP, set in firmware), as in Nordic config 1.\nPins checked against nRF54L15 PS v1.0 Table 79: SPIM00 uses its dedicated P2 pins (SCK P2.01, SDO P2.02, SDI P2.04; set E0E1 drive for 32 MHz),\nTWIM2x SCL on clock pin P1.03, SDA on P1.05, BATTLVL on AIN0 (P1.04), UARTE30 on P0. Pins arranged by side to cut crossovers (2026-11-29).\nP2 has no GPIOTE/SENSE, so every interrupt or wake input (LORA_DIO1, TIMEPULSE, DS1-4) is on P1.\nP1.02/P1.03 are NFC pins: disable NFC in NFCT PADCONFIG; P1.02 = LORA_DIO1 (moved from P1.14 on 2026-12-04 for routing): it idles low while SCL on P1.03 idles high, so expect a small NFC-pad leakage (INFC_LEAK); P1.14 is spare.\nP2.10 = EN1 (output). P1.12 = EN2. P2 has no interrupts: outputs or polled inputs only. SWD on dedicated pins; no SWO/JTDI."
 		(exclude_from_sim no)
 		(at 15.24 195.834 0)
 		(effects
@@ -4897,7 +4897,7 @@
 		(uuid "2a0ae98c-a58f-5246-adc3-cd4d49d00ced")
 	)
 	(no_connect
-		(at 55.88 93.98)
+		(at 55.88 124.46)
 		(uuid "78359a9d-600c-5ded-82ba-1281c69150ba")
 	)
 	(no_connect
@@ -5088,7 +5088,7 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 124.46) (xy 48.26 124.46)
+			(xy 55.88 93.98) (xy 48.26 93.98)
 		)
 		(stroke
 			(width 0)
@@ -6087,7 +6087,7 @@
 		(uuid "ff965e97-6050-5b91-9821-1cbbc52b680f")
 	)
 	(label "LORA_DIO1"
-		(at 48.26 124.46 180)
+		(at 48.26 93.98 180)
 		(effects
 			(font
 				(size 1.27 1.27)
