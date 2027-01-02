@@ -6,7 +6,7 @@
 	(paper "A3")
 	(title_block
 		(title "MCU and LoRa radio")
-		(comment 1 "B03: nRF54L15 + SX1262 + TCA9534")
+		(comment 1 "B03: nRF54LM20A + SX1262 + TCA9534")
 	)
 	(lib_symbols
 		(symbol "Custom:PE4259"
@@ -4589,7 +4589,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "nRF54L15 support per Nordic PS \"Circuit configuration 1 for QFN48\" (DC/DC on): C39 10uF + C40 at pins 47/48; C41-C43 at pins 10/22/36; C45 on DECD; FB1 feeds DECA/DECRF from DECD\nwith C70 2.2uF, C44 10nF (at DECA pin 43) and C71 2.2nF (at DECRF pin 33); R59 1k series reset; C72 3.9pF on SWDIO. Nordic uses 0201 for these; 0402 here (place each cap at its pin)."
+	(text "nRF54LM20A support per Nordic nRF54LM20B-QGAA reference v1.0 (DC/DC on): C39 10uF + C40 100nF at VDD pin 42, C41/C42 at VDD pins 6/51 (C43 spare); L1 4.7uH DCC->DECD with C45 2.2uF;\nFB1 feeds DECA/DECRF (pins 46/36, tied) from DECD with C44 + C70 2.2uF; R59 1k series reset. C71/C72 not fitted (not in the QGAA reference). Nordic uses 0201 for these; 0402 here (place each cap at its pin)."
 		(exclude_from_sim no)
 		(at 15.24 189.23 0)
 		(effects
@@ -4644,7 +4644,7 @@
 		)
 		(uuid "54f68c22-a79c-59ef-9694-899fc6fb48c7")
 	)
-	(text "Microcontroller (nRF54L15)"
+	(text "Microcontroller (nRF54LM20A)"
 		(exclude_from_sim no)
 		(at 20.32 35.56 0)
 		(effects
@@ -4655,7 +4655,7 @@
 		)
 		(uuid "6799bf48-9ec5-545f-9d3b-4ae51b32b38e")
 	)
-	(text "nRF54L15 crystals use the internal load capacitors (XOSC32M/XOSC32KI INTCAP, set in firmware), as in Nordic config 1.\nPins checked against nRF54L15 PS v1.0 Table 79: SPIM00 uses its dedicated P2 pins (SCK P2.01, SDO P2.02, SDI P2.04; set E0E1 drive for 32 MHz),\nTWIM2x SCL on clock pin P1.03, SDA on P1.05, BATTLVL on AIN0 (P1.04), UARTE30 on P0. Pins arranged by side to cut crossovers (2026-11-29).\nP2 has no GPIOTE/SENSE, so every interrupt or wake input (LORA_DIO1, TIMEPULSE, DS1-4) is on P1.\nP1.02/P1.03 are NFC pins: disable NFC in NFCT PADCONFIG; P1.02 is spare, drive it high or match SCL to avoid NFC pad leakage.\nP2.10 = EN1 (output). P1.12 = EN2. P2 has no interrupts: outputs or polled inputs only. SWD on dedicated pins; no SWO/JTDI."
+	(text "nRF54LM20A crystals use the internal load capacitors (set in firmware), as in the Nordic QGAA reference.\nPins per nRF54LM20A datasheet v1.0: SPIM00 on its dedicated P2 pins (SCK P2.01, SDO P2.02, SDI P2.04); TWIM2x SCL on clock pin P1.03, SDA on P1.04; UARTE2x (VCP) on P1.29/P1.30;\nanalog inputs BATTLVL = AIN0 (P1.00), EM_DS = AIN5 (P1.05), EM_SENSE = AIN4 (P1.06). P2 has no interrupts, so LORA_DIO1 (P1.19), TIMEPULSE (P1.07) and other inputs are on P0/P1.\nSpare: P1.01/P1.02 (NFC pins; disable NFC first), P1.09, P0.03. USB pins 17-21 unconnected. SWD and nRESET on dedicated pins; no SWO/JTDI.\n\"$\" on a label = signal tied to a specific nRF54LM20A pin or pin class (dedicated SPIM00/SWD/reset pin, clock pin, analog input)."
 		(exclude_from_sim no)
 		(at 15.24 195.834 0)
 		(effects
@@ -4666,7 +4666,7 @@
 		)
 		(uuid "68f7038f-b504-5c89-bb27-330ac2cbc27f")
 	)
-	(text "2.4 GHz BLE match = Nordic config 1 (LQP03HQ / GJM0335 WB, 0201). C46 grounds ONLY to VSS_PA (pin 32), which joins GND only at the centre pad (pin 49);\nC47 grounds only to the bottom ground layer. L4, C73, AE1 not fitted until BLE."
+	(text "2.4 GHz BLE match = Nordic nRF54LM20B-QGAA reference (L2 2.7nH, C46 1.5pF, L3 2.0nH, C47 2.0pF, L4 2.0nH, C73 1.5pF; LQP03HQ / GJM0335, 0201). C46 grounds ONLY to VSS pin 35, which joins GND only at the centre pad (pin 53);\nC47 grounds only to the bottom ground layer. AE1 = Johanson 2450AT18D0100 (fitted): keep its 4.0 x 6.0 mm ground clearance from the board edge."
 		(exclude_from_sim no)
 		(at 15.24 210.566 0)
 		(effects
@@ -6228,7 +6228,7 @@
 			)
 		)
 	)
-	(global_label "$VCP_TX"
+	(global_label "VCP_TX"
 		(shape bidirectional)
 		(at 55.88 127 180)
 		(fields_autoplaced yes)
@@ -6251,7 +6251,7 @@
 			)
 		)
 	)
-	(global_label "SCLK"
+	(global_label "$SCLK"
 		(shape bidirectional)
 		(at 96.52 91.44 0)
 		(fields_autoplaced yes)
@@ -6320,7 +6320,7 @@
 			)
 		)
 	)
-	(global_label "SDO"
+	(global_label "$SDO"
 		(shape bidirectional)
 		(at 96.52 99.06 0)
 		(fields_autoplaced yes)
@@ -6435,7 +6435,7 @@
 			)
 		)
 	)
-	(global_label "SCLK"
+	(global_label "$SCLK"
 		(shape bidirectional)
 		(at 175.26 93.98 180)
 		(fields_autoplaced yes)
@@ -6458,7 +6458,7 @@
 			)
 		)
 	)
-	(global_label "$SDA"
+	(global_label "SDA"
 		(shape bidirectional)
 		(at 55.88 101.6 180)
 		(fields_autoplaced yes)
@@ -6642,7 +6642,7 @@
 			)
 		)
 	)
-	(global_label "SDI"
+	(global_label "$SDI"
 		(shape bidirectional)
 		(at 96.52 93.98 0)
 		(fields_autoplaced yes)
@@ -6665,7 +6665,7 @@
 			)
 		)
 	)
-	(global_label "BATTLVL"
+	(global_label "$BATTLVL"
 		(shape bidirectional)
 		(at 55.88 99.06 180)
 		(fields_autoplaced yes)
@@ -6711,7 +6711,7 @@
 			)
 		)
 	)
-	(global_label "SDI"
+	(global_label "$SDI"
 		(shape bidirectional)
 		(at 175.26 96.52 180)
 		(fields_autoplaced yes)
@@ -6734,7 +6734,7 @@
 			)
 		)
 	)
-	(global_label "$SDA"
+	(global_label "SDA"
 		(shape bidirectional)
 		(at 365.76 48.26 180)
 		(fields_autoplaced yes)
@@ -6780,7 +6780,7 @@
 			)
 		)
 	)
-	(global_label "EM_DS"
+	(global_label "$EM_DS"
 		(shape input)
 		(at 55.88 106.68 180)
 		(fields_autoplaced yes)
@@ -6807,7 +6807,7 @@
 		(at 55.88 114.3)
 		(uuid "59f8c21e-34c2-4637-944e-3ff12c017150")
 	)
-	(global_label "SDO"
+	(global_label "$SDO"
 		(shape bidirectional)
 		(at 175.26 99.06 180)
 		(fields_autoplaced yes)
@@ -6830,7 +6830,7 @@
 			)
 		)
 	)
-	(global_label "$VCP_RX"
+	(global_label "VCP_RX"
 		(shape bidirectional)
 		(at 55.88 129.54 180)
 		(fields_autoplaced yes)
@@ -6972,7 +6972,7 @@
 			)
 		)
 	)
-	(global_label "EM_SENSE"
+	(global_label "$EM_SENSE"
 		(shape input)
 		(at 55.88 104.14 180)
 		(fields_autoplaced yes)

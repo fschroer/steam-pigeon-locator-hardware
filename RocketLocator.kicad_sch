@@ -10352,7 +10352,7 @@
 		)
 		(uuid "0a39abd7-8226-4e15-9bcd-c2f5a2585805")
 	)
-	(text "B03: STM32WL5MOC (U5) replaced by nRF54L15\n+ SX1262 + TCA9534 on sheet MCU_Radio.\nAll MCU signals connect through the\nexisting global labels. SWO and JTDI are\nnot available on the nRF54L15."
+	(text "B03: STM32WL5MOC (U5) replaced by nRF54LM20A\n+ SX1262 + TCA9534 on sheet MCU_Radio.\nAll MCU signals connect through the\nexisting global labels. \"$\" marks a signal\ntied to a specific nRF54LM20A pin.\nNo SWO or JTDI on the nRF54LM20A."
 		(exclude_from_sim no)
 		(at 300 156 0)
 		(effects
@@ -12553,7 +12553,7 @@
 			)
 		)
 	)
-	(global_label "SDO"
+	(global_label "$SDO"
 		(shape input)
 		(at 369.57 215.9 180)
 		(fields_autoplaced yes)
@@ -12769,7 +12769,7 @@
 			)
 		)
 	)
-	(global_label "$SDA"
+	(global_label "SDA"
 		(shape input)
 		(at 91.44 269.24 180)
 		(fields_autoplaced yes)
@@ -12865,7 +12865,7 @@
 			)
 		)
 	)
-	(global_label "SDO"
+	(global_label "$SDO"
 		(shape input)
 		(at 29.21 201.93 180)
 		(fields_autoplaced yes)
@@ -12961,7 +12961,7 @@
 			)
 		)
 	)
-	(global_label "BATTLVL"
+	(global_label "$BATTLVL"
 		(shape input)
 		(at 252.73 101.6 180)
 		(fields_autoplaced yes)
@@ -13057,7 +13057,7 @@
 			)
 		)
 	)
-	(global_label "SDO"
+	(global_label "$SDO"
 		(shape input)
 		(at 88.9 200.66 180)
 		(fields_autoplaced yes)
@@ -13321,7 +13321,7 @@
 			)
 		)
 	)
-	(global_label "$VCP_RX"
+	(global_label "VCP_RX"
 		(shape input)
 		(at 87.63 48.26 0)
 		(fields_autoplaced yes)
@@ -13417,7 +13417,7 @@
 			)
 		)
 	)
-	(global_label "SDI"
+	(global_label "$SDI"
 		(shape input)
 		(at 369.57 213.36 180)
 		(fields_autoplaced yes)
@@ -13465,7 +13465,7 @@
 			)
 		)
 	)
-	(global_label "$VCP_TX"
+	(global_label "VCP_TX"
 		(shape input)
 		(at 87.63 50.8 0)
 		(fields_autoplaced yes)
@@ -13513,7 +13513,7 @@
 			)
 		)
 	)
-	(global_label "$SDA"
+	(global_label "SDA"
 		(shape input)
 		(at 60.96 135.89 0)
 		(fields_autoplaced yes)
@@ -13633,7 +13633,7 @@
 			)
 		)
 	)
-	(global_label "SCLK"
+	(global_label "$SCLK"
 		(shape input)
 		(at 369.57 210.82 180)
 		(fields_autoplaced yes)
@@ -13705,7 +13705,7 @@
 			)
 		)
 	)
-	(global_label "$SDA"
+	(global_label "SDA"
 		(shape input)
 		(at 73.66 160.02 180)
 		(fields_autoplaced yes)
@@ -13825,7 +13825,7 @@
 			)
 		)
 	)
-	(global_label "SDI"
+	(global_label "$SDI"
 		(shape input)
 		(at 88.9 203.2 180)
 		(fields_autoplaced yes)
@@ -13849,7 +13849,7 @@
 			)
 		)
 	)
-	(global_label "SCLK"
+	(global_label "$SCLK"
 		(shape input)
 		(at 29.21 207.01 180)
 		(fields_autoplaced yes)
@@ -13969,7 +13969,7 @@
 			)
 		)
 	)
-	(global_label "SCLK"
+	(global_label "$SCLK"
 		(shape input)
 		(at 88.9 205.74 180)
 		(fields_autoplaced yes)
@@ -14305,7 +14305,7 @@
 			)
 		)
 	)
-	(global_label "SDI"
+	(global_label "$SDI"
 		(shape input)
 		(at 29.21 204.47 180)
 		(fields_autoplaced yes)
@@ -34013,7 +34013,7 @@
 		)
 		(uuid "c2d7be3a-ac5a-42fa-a4ef-87a6a9f66c3e")
 	)
-	(global_label "EM_DS"
+	(global_label "$EM_DS"
 		(shape output)
 		(at 332.74 198.12 90)
 		(fields_autoplaced yes)
@@ -34600,7 +34600,7 @@
 		)
 		(uuid "e496918b-1f8d-43e0-82ce-b40f0af37269")
 	)
-	(global_label "EM_SENSE"
+	(global_label "$EM_SENSE"
 		(shape output)
 		(at 350.52 228.6 0)
 		(fields_autoplaced yes)
