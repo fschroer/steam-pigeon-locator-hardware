@@ -4948,17 +4948,53 @@
 		(color 0 0 0 0)
 		(uuid "f59b3b80-bbaa-54c1-a610-72ecf5abcb3e")
 	)
-	(no_connect
-		(at 386.08 58.42)
-		(uuid "07aa7c5b-4dd7-53cc-8c21-9606ec0959b5")
+	(global_label "EM_A0"
+		(shape output)
+		(at 386.08 58.42 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d02ba6cd-626c-4bb2-b265-f3a61e4789d8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 386.08 58.42 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 	)
 	(no_connect
 		(at 96.52 127)
 		(uuid "0eec7bdd-3a3a-4497-a215-ad24c3ee197e")
 	)
-	(no_connect
-		(at 386.08 60.96)
-		(uuid "2a0ae98c-a58f-5246-adc3-cd4d49d00ced")
+	(global_label "EM_A1"
+		(shape output)
+		(at 386.08 60.96 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d77d08ae-50a1-4f05-ac72-16b7988cb776")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 386.08 60.96 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 	)
 	(no_connect
 		(at 96.52 129.54)
@@ -6744,8 +6780,8 @@
 			)
 		)
 	)
-	(global_label "DS2"
-		(shape bidirectional)
+	(global_label "EM_DS"
+		(shape input)
 		(at 55.88 106.68 180)
 		(fields_autoplaced yes)
 		(effects
@@ -6767,28 +6803,9 @@
 			)
 		)
 	)
-	(global_label "DS4"
-		(shape bidirectional)
-		(at 55.88 114.3 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "a6864f70-4271-52ae-b887-5b8f18328ae2")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 55.88 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
+	(no_connect
+		(at 55.88 114.3)
+		(uuid "59f8c21e-34c2-4637-944e-3ff12c017150")
 	)
 	(global_label "SDO"
 		(shape bidirectional)
@@ -6836,28 +6853,9 @@
 			)
 		)
 	)
-	(global_label "DS3"
-		(shape bidirectional)
-		(at 55.88 116.84 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "b8059924-6dfa-5efa-8bd6-ce2c8dc47dd4")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 55.88 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
+	(no_connect
+		(at 55.88 116.84)
+		(uuid "2a88c751-d1e6-430e-8d8b-c7cfd860ded7")
 	)
 	(global_label "SOFT_LED1"
 		(shape bidirectional)
@@ -6974,8 +6972,8 @@
 			)
 		)
 	)
-	(global_label "DS1"
-		(shape bidirectional)
+	(global_label "EM_SENSE"
+		(shape input)
 		(at 55.88 104.14 180)
 		(fields_autoplaced yes)
 		(effects

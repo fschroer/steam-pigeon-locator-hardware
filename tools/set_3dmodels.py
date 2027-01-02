@@ -50,6 +50,9 @@ MAP = {
     "Package_SO:TSSOP-16_4.4x5mm_P0.65mm": (K + "TSSOP-16_4.4x5mm_P0.65mm.step", 0),
     "Package_TO_SOT_SMD:SOT-363_SC-70-6": (K + "SOT-363_SC-70-6.step", 0),
     "RF_Antenna:Johanson_2450AT18x100": (K + "Johanson_2450AT18x100.step", 0),
+    "Resistor_SMD:R_Array_Convex_4x0402": (K + "R_Array_Convex_4x0402.step", 0),
+    # stand-in: no stock model for the 1.8x2.6 mm UQFN-16 (TI RSV); NXP SOT1832-1 is 1.6x2.4 mm
+    "Package_DFN_QFN:UQFN-16_1.8x2.6mm_P0.4mm": (K + "NXP_SOT1832-1_UQFN-16-1EP_1.6x2.4mm_P0.4mm_EP0.6x1.4mm.step", 0),
 }
 
 MODEL_RE = re.compile(r'\r?\n(\t+)\(model "[^"]*"\r?\n.*?\r?\n\1\)', re.S)
