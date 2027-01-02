@@ -21996,7 +21996,7 @@
 			(size 0.56 0.62)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "+3V3")
+			(net "+BATT")
 			(uuid "81502f4f-f196-46c5-b9aa-06c162dd181f")
 		)
 		(pad "2" smd roundrect
@@ -36980,7 +36980,7 @@
 			(size 0.8 0.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "+3V3")
+			(net "+BATT")
 			(uuid "bbee018d-d448-4eea-890b-73e79440cc5a")
 		)
 		(pad "13" smd roundrect

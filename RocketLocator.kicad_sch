@@ -33673,7 +33673,7 @@
 		(uuid "19c75fe7-c5be-4d45-989d-66b90c9f214b")
 	)
 	(symbol
-		(lib_id "power:+3V3")
+		(lib_id "power:+BATT")
 		(at 314.96 187.96 0)
 		(unit 1)
 		(body_style 1)
@@ -33692,7 +33692,7 @@
 				) (justify left)
 			)
 		)
-		(property "Value" "+3V3"
+		(property "Value" "+BATT"
 			(at 313.69 184.15 0)
 			
 			(effects
@@ -34633,7 +34633,7 @@
 		)
 		(uuid "52a2e60b-ba9a-455a-8b52-287fd47fbda5")
 	)
-	(text "DSON on: 3V3SW drives ~1.5-2.5 mA per channel through R27/R28/R37/R39 (1.2K),\nthe e-match and the 1K bleeder || TPS22950 QOD to GND. One shorted 1.2K gives\n<= ~30 mA (MJG/J-Tek: 40 mA max test, 300 mA no-fire).\nU24: EM_A1:A0 = 00..11 selects Ch1..Ch4 (EN = 3V3SW). U25 gain 100:\nEM_SENSE = 100 x V(DSn - DEPLOYn+), EM_DS = V(DSn).\nR = (EM_SENSE/100) / ((V(3V3SW) - EM_DS) / 1.2K); read offset with DSON off.\nRN1/RN2 (4x100R) limit current if DSn/DEPLOYn+ reach VBATT while firing."
+	(text "DSON on: 3V3SW drives ~1.5-2.5 mA per channel through R27/R28/R37/R39 (1.2K),\nthe e-match and the 1K bleeder || TPS22950 QOD to GND. One shorted 1.2K gives\n<= ~30 mA (MJG/J-Tek: 40 mA max test, 300 mA no-fire).\nU24: EM_A1:A0 = 00..11 selects Ch1..Ch4 (EN = 3V3SW). U25 gain 100:\nEM_SENSE = 100 x V(DSn - DEPLOYn+), EM_DS = V(DSn).\nR = (EM_SENSE/100) / ((V(3V3SW) - EM_DS) / 1.2K); read offset with DSON off.\nU24 VDD = +BATT so DEPLOYn+/DSn at VBATT while firing stay inside its rails.\nRN1/RN2 (4x100R) limit fault current into U24 and the MCU ADC pin."
 		(exclude_from_sim no)
 		(at 284.48 243.84 0)
 		(effects
