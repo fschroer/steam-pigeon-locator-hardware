@@ -6736,7 +6736,7 @@
 		(path "/fc5f6062-7bdf-54e7-8e59-2a92d20131cc/d54defa3-6d50-5f63-9707-5fab8ac7e9f7")
 		(sheetname "/MCU_Radio/")
 		(sheetfile "MCU_Radio.kicad_sch")
-		(attr smd dnp)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
 			(start -0.7 -0.35)
@@ -21105,7 +21105,7 @@
 		(path "/fc5f6062-7bdf-54e7-8e59-2a92d20131cc/7587f6bf-f0d3-548a-86c4-f42837a9fc7a")
 		(sheetname "/MCU_Radio/")
 		(sheetfile "MCU_Radio.kicad_sch")
-		(attr smd dnp)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
 			(start -0.7 0.35)
@@ -29735,6 +29735,151 @@
 				(xyz 0 0 0)
 			)
 		)
+	)
+	(footprint "Custom:Johanson_2450AT18D0100"
+		(layer "B.Cu")
+		(uuid "765df460-f0b2-4369-96b8-7495d8401335")
+		(at 56.5 43.4 180)
+		(descr "Johanson 2450AT18D0100 2.4 GHz chip antenna, 3.2x1.6 mm, 4 terminals (1 FEED, 2-4 GND; pad 1 = feed, all GND corners numbered 2). Land pattern per Johanson datasheet rev 5.0: 1.0x0.6 mm pads at x=+-1.5, y=+-0.65 (top view). Datasheet needs a 4.0 x 6.0 mm ground-free area on all layers from the board edge.")
+		(tags "antenna chip 2.4GHz BLE Johanson")
+		(property "Reference" "AE1"
+			(at 0 1.85 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "858f3475-d091-4ada-8895-bb144348a8a1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Value" "2450AT18D0100001E"
+			(at 0 -1.9 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "ee195008-e79a-4d76-8bcf-d630f94403f9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "93c856ea-e643-401e-a106-9d7470690c0c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "15e8d660-b03e-4327-8699-6367b819589f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C7450310"
+			(at 0 0 180)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "8a87c4b3-59b5-4292-9dad-7dbdf9e12aaa")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "2450AT18D0100001E"
+			(at 0 0 180)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "a710b7ec-5b72-4990-af5e-1d5c7a8d8a86")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(path "/fc5f6062-7bdf-54e7-8e59-2a92d20131cc/8503ff52-e936-5040-85d8-f3cfbac81d04")
+		(sheetname "/MCU_Radio/")
+		(sheetfile "MCU_Radio.kicad_sch")
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start 2.2 1.15)
+			(end 2.2 -1.15)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "B.SilkS")
+			(uuid "0471d694-ff79-4da1-a116-851a864b4179")
+		)
+		(fp_rect
+			(start -2.25 1.2)
+			(end 2.25 -1.2)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "B.CrtYd")
+			(uuid "bf3b28cb-5f37-4f81-b01a-776484c78323")
+		)
+		(fp_rect
+			(start -1.6 0.8)
+			(end 1.6 -0.8)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "B.Fab")
+			(uuid "5b129bfb-500b-4d51-ba2f-46631ba97f50")
+		)
+		(pad "1" smd rect
+			(at 1.5 0.65 180)
+			(size 1 0.6)
+			(layers "B.Cu" "B.Mask" "B.Paste")
+			(net "Net-(AE1-FEED)")
+			(uuid "2e146642-b3ca-4e53-81e0-90ae0ad4b23f")
+		)
+		(pad "2" smd rect
+			(at -1.5 -0.65 180)
+			(size 1 0.6)
+			(layers "B.Cu" "B.Mask" "B.Paste")
+			(net "GND")
+			(uuid "e585a7e3-0065-403c-bf6a-0e1b70a9e839")
+		)
+		(pad "2" smd rect
+			(at -1.5 0.65 180)
+			(size 1 0.6)
+			(layers "B.Cu" "B.Mask" "B.Paste")
+			(net "GND")
+			(uuid "fb68cd4e-27aa-47f6-bd8e-3491486e93ba")
+		)
+		(pad "2" smd rect
+			(at 1.5 -0.65 180)
+			(size 1 0.6)
+			(layers "B.Cu" "B.Mask" "B.Paste")
+			(net "GND")
+			(uuid "6d8e723c-a14d-4d7d-956d-311d188455ff")
+		)
+		(embedded_fonts no)
 	)
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "B.Cu")
@@ -39236,257 +39381,6 @@
 			)
 		)
 	)
-	(footprint "RF_Antenna:Johanson_2450AT18x100"
-		(layer "B.Cu")
-		(uuid "ee540ea3-a1cf-467d-a588-273229456654")
-		(at 56.5 43.4)
-		(descr "Johanson 2450AT43F0100 SMD antenna 2400-2500Mhz, -0.5dBi, https://www.johansontechnology.com/datasheets/2450AT18A100/2450AT18A100.pdf")
-		(tags "antenna")
-		(property "Reference" "AE1"
-			(at 0 1.85 180)
-			(layer "B.SilkS")
-			(hide yes)
-			(uuid "aa95328c-5260-40a3-ad2a-8779a677ba8c")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Value" "2450AT18D0100002E"
-			(at 0 -1.85 180)
-			(layer "B.Fab")
-			(uuid "98687925-f60f-4f21-86aa-9f758a5b2248")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "d81cf34e-d87b-4545-9570-f7a6bd7e662e")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Description" ""
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "7a505284-2316-499e-99df-27d39ba709a7")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "LCSC" "C17410360"
-			(at 0 0 180)
-			(layer "B.SilkS")
-			(hide yes)
-			(uuid "95f3ea26-8482-478e-895c-35e6e0331a7d")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "MPN" "2450AT18D0100002E"
-			(at 0 0 180)
-			(layer "B.SilkS")
-			(hide yes)
-			(uuid "054c0d93-8f05-4bfb-b16b-f661864c4f36")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(path "/fc5f6062-7bdf-54e7-8e59-2a92d20131cc/8503ff52-e936-5040-85d8-f3cfbac81d04")
-		(sheetname "/MCU_Radio/")
-		(sheetfile "MCU_Radio.kicad_sch")
-		(attr smd dnp)
-		(duplicate_pad_numbers_are_jumpers no)
-		(fp_line
-			(start -2.31 -1.16)
-			(end 1.6 -1.16)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "0a6d86b1-9eac-4360-865a-7aa506f0c641")
-		)
-		(fp_line
-			(start -2.31 1.16)
-			(end -2.31 -1.16)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "76ede006-8870-434c-b528-15fb150e4b10")
-		)
-		(fp_line
-			(start 1.6 1.16)
-			(end -2.31 1.16)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "f3636eab-012e-4152-9dec-d7af4becb900")
-		)
-		(fp_line
-			(start -2.3 -1.15)
-			(end -2.3 1.15)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "B.CrtYd")
-			(uuid "9e8da94c-b06a-4a93-8a07-a78e7495ab01")
-		)
-		(fp_line
-			(start -2.3 1.15)
-			(end 2.3 1.15)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "B.CrtYd")
-			(uuid "b12bebf0-9bd7-4802-a326-a7fd2645817a")
-		)
-		(fp_line
-			(start 2.3 -1.15)
-			(end -2.3 -1.15)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "B.CrtYd")
-			(uuid "1bb36016-5128-4bb1-aceb-abb11c179f5a")
-		)
-		(fp_line
-			(start 2.3 1.15)
-			(end 2.3 -1.15)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "B.CrtYd")
-			(uuid "a22614af-5c73-456f-8723-2f1688ba300d")
-		)
-		(fp_line
-			(start -1.6 -0.8)
-			(end 1.6 -0.8)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "edbbb291-ad15-4e13-bf42-abcec925004e")
-		)
-		(fp_line
-			(start -1.6 0.4)
-			(end -1.6 -0.8)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "a1f0037a-bb4b-452a-a7fa-948eb894cc16")
-		)
-		(fp_line
-			(start -1.2 0.8)
-			(end -1.6 0.4)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "539f625e-b518-49c7-9aa9-06fca52e6cc0")
-		)
-		(fp_line
-			(start 1.6 -0.8)
-			(end 1.6 0.8)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "da5f9200-55f7-4b7b-8713-dc7651fa8b51")
-		)
-		(fp_line
-			(start 1.6 0.8)
-			(end -1.2 0.8)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "2b0783d5-0d55-440c-b53a-2613f3c78829")
-		)
-		(fp_text user "${REFERENCE}"
-			(at 0 0 180)
-			(layer "B.Fab")
-			(uuid "401d6eaa-dee5-44a8-b634-44937d41ea5c")
-			(effects
-				(font
-					(size 0.8 0.8)
-					(thickness 0.12)
-				)
-				(justify mirror)
-			)
-		)
-		(pad "1" smd roundrect
-			(at -1.45 0)
-			(size 1.2 1.8)
-			(layers "B.Cu" "B.Mask" "B.Paste")
-			(roundrect_rratio 0.208333)
-			(net "Net-(AE1-FEED)")
-			(uuid "c82431f2-d99d-4893-8976-0f0d6415ee8c")
-		)
-		(pad "2" smd roundrect
-			(at 1.45 0)
-			(size 1.2 1.8)
-			(layers "B.Cu" "B.Mask" "B.Paste")
-			(roundrect_rratio 0.208333)
-			(net "unconnected-(AE1-PCB_Trace-Pad2)")
-			(uuid "61053214-c894-47e2-9b1e-eeea5149949a")
-		)
-		(embedded_fonts no)
-		(model "${KIPRJMOD}/lib/3dmodels/kicad/Johanson_2450AT18x100.step"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
-		)
-	)
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "B.Cu")
 		(uuid "eeafd26d-d729-45db-8861-4e8337a27a10")
@@ -41753,24 +41647,6 @@
 		(uuid "899110e2-ba4a-48f6-ae05-f82c7f859a33")
 	)
 	(via
-		(at 55.73 39.1)
-		(size 0.45)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(capping no)
-		(covering
-			(front no)
-			(back no)
-		)
-		(plugging
-			(front no)
-			(back no)
-		)
-		(filling no)
-		(net "GND")
-		(uuid "8d1da9ce-bf69-49c9-ad20-c147e5cf6434")
-	)
-	(via
 		(at 30 28.23)
 		(size 0.45)
 		(drill 0.3)
@@ -42322,24 +42198,6 @@
 		(layers "F.Cu" "B.Cu")
 		(net "GND")
 		(uuid "ce50ff81-fff2-454b-bec0-75458cc9de2c")
-	)
-	(via
-		(at 57.03 40.4)
-		(size 0.45)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(capping no)
-		(covering
-			(front no)
-			(back no)
-		)
-		(plugging
-			(front no)
-			(back no)
-		)
-		(filling no)
-		(net "GND")
-		(uuid "d2fbf7ef-7478-48de-b345-66fa3af83279")
 	)
 	(via
 		(at 50.666 35)
@@ -53177,6 +53035,37 @@
 				(xy 21.328873 20.904816) (xy 21.165811 21.023288) (xy 21.023288 21.165811) (xy 20.904816 21.328873)
 				(xy 20.813314 21.508457) (xy 20.751028 21.700153) (xy 20.7195 21.899218) (xy 20.2005 21.899218)
 				(xy 20.2005 20.2995) (xy 20.219407 20.241309) (xy 20.268907 20.205345) (xy 20.2995 20.2005) (xy 73.7005 20.2005)
+			)
+		)
+	)
+	(zone
+		(layers "F.Cu" "B.Cu" "In1.Cu" "In2.Cu")
+		(uuid "b58bba86-49eb-4930-a444-a740b9c0ec23")
+		(name "AE1 ground clearance (Johanson asks 4.0x6.0 mm; 4.0x5.05 here, GPS U2 pads above)")
+		(hatch edge 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(keepout
+			(tracks allowed)
+			(vias not_allowed)
+			(pads allowed)
+			(copperpour not_allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy 54.5 45.05) (xy 58.5 45.05) (xy 58.5 40) (xy 54.5 40)
 			)
 		)
 	)

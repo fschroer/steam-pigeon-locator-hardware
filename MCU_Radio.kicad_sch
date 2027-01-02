@@ -4985,10 +4985,6 @@
 		(uuid "dc18de5d-3a3c-5ded-858f-b169a535272d")
 	)
 	(no_connect
-		(at 149.86 157.48)
-		(uuid "eae58119-a86f-5fb2-926f-6c0c095dde2d")
-	)
-	(no_connect
 		(at 96.52 132.08)
 		(uuid "f5e2bf52-6f22-4f89-a524-fd8977992af6")
 	)
@@ -11678,7 +11674,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "7587f6bf-f0d3-548a-86c4-f42837a9fc7a")
 		(property "Reference" "L4"
 			(at 133.35 153.03 90)
@@ -12958,7 +12954,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "8503ff52-e936-5040-85d8-f3cfbac81d04")
 		(property "Reference" "AE1"
 			(at 147.32 142.24 0)
@@ -12970,7 +12966,7 @@
 				)
 			)
 		)
-		(property "Value" "2450AT18D0100002E"
+		(property "Value" "2450AT18D0100001E"
 			(at 147.32 144.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12980,7 +12976,7 @@
 				)
 			)
 		)
-		(property "Footprint" "RF_Antenna:Johanson_2450AT18x100"
+		(property "Footprint" "Custom:Johanson_2450AT18D0100"
 			(at 147.32 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -13013,7 +13009,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C17410360"
+		(property "LCSC" "C7450310"
 			(at 147.32 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -13024,7 +13020,7 @@
 				)
 			)
 		)
-		(property "MPN" "2450AT18D0100002E"
+		(property "MPN" "2450AT18D0100001E"
 			(at 147.32 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -15225,6 +15221,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 149.86 157.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cebe7b93-4e2e-462a-b486-21ad6e5fb8a8")
+		(property "Reference" "#PWR155"
+			(at 149.86 160.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 149.86 161.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 149.86 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 149.86 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 149.86 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5f3f2722-a783-4384-9a11-c12b48965cb2")
+		)
+		(instances
+			(project "RocketLocator"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/fc5f6062-7bdf-54e7-8e59-2a92d20131cc"
+					(reference "#PWR155")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3V3")
 		(at 190.5 78.74 0)
 		(unit 1)
@@ -15591,7 +15664,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "d54defa3-6d50-5f63-9707-5fab8ac7e9f7")
 		(property "Reference" "C73"
 			(at 142.24 160.02 0)
