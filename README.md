@@ -14,7 +14,7 @@ KiCad 10 design for the Steam Pigeon rocket locator: an nRF54LM20A MCU (BLE) wit
 | Deployment | Arm switch U13 (DMP2021UFDF) driven by DARM, four TPS22950 high-side switches plus PMXB43UNE (DFN1010D-3) low-side return switches (Q4-Q7) on J2 and J4; continuity sense DS1-DS4 on the return side |
 | Audio | PAM8904 piezo driver (U11) |
 
-Board size is 54 x 25 mm, 4 layers. The silkscreen carries the board revision (currently `SPL915STM B03`).
+Board size is 54 x 25 mm, 4 layers. The silkscreen carries the board revision (currently `SPL915NRF B03`).
 
 ## Repository layout
 

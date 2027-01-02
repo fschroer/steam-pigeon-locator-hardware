@@ -40936,7 +40936,7 @@
 		(layer "Edge.Cuts")
 		(uuid "f7a1fdec-3373-4f2c-9bd7-3412559ac482")
 	)
-	(gr_text "SPL915STM B03"
+	(gr_text "SPL915NRF B03"
 		(at 34.2 44.27 0)
 		(layer "F.SilkS")
 		(uuid "3def0672-3d83-48f7-bcb3-c4be8da902d5")
